@@ -1,3 +1,5 @@
+> 📚 本文精简版与其他 AI 订阅付款教程见合集站 [AI 订阅海外付款教程](https://shiqi446-blip.github.io/)（本篇：[网页版](https://shiqi446-blip.github.io/midjourney-payment/)）
+
 # Midjourney 怎么付款：四档价格怎么选、订阅被拒按什么顺序查、银行账单上的 pending 算不算扣款（2026 年 12 月复查）
 
 > 核实日期：2026-12-22（北京时间）。价格、规则以各服务官方页面为准，可能随时调整。

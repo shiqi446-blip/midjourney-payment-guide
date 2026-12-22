@@ -113,7 +113,7 @@ Midjourney 帮助中心的 [Unsuccessful Payments](https://docs.midjourney.com/h
 
 利益相关：本文由 Pink Card 团队整理，这一节讲的是我们自己的产品。
 
-[Pink Card](https://pinkcard.cc/) 是 PinkWallet 旗下的美元预付虚拟卡（Mastercard / Visa），运营方是加拿大本地金融科技公司 Pink Wallet Technology Inc.，在加拿大 FINTRAC 登记为货币服务商（MSB，注册号 C100001073，可在 [FINTRAC 官方查询页](https://fintrac-canafe.canada.ca/msb-esm/reg-eng) 核对），有 [iOS App](https://apps.apple.com/us/app/id6756553472)。网页选面值、支付宝扫码付款，约 1–2 分钟自动把卡号、有效期、CVV 发到邮箱，拿到后按上面的步骤在 Midjourney 结算页填卡；续充付款后 5–10 分钟内到卡，卡号不变，Midjourney 那边不用重新绑卡。它不是 Midjourney 的官方渠道；能不能付成功最终由 Stripe 和发卡环节判断，被拒时同样按上面的顺序排查。
+[Pink Card](https://pinkcard.cc/?s=github&c=gh06) 是 PinkWallet 旗下的美元预付虚拟卡（Mastercard / Visa），运营方是加拿大本地金融科技公司 Pink Wallet Technology Inc.，在加拿大 FINTRAC 登记为货币服务商（MSB，注册号 C100001073，可在 [FINTRAC 官方查询页](https://fintrac-canafe.canada.ca/msb-esm/reg-eng) 核对），有 [iOS App](https://apps.apple.com/us/app/id6756553472)。网页选面值、支付宝扫码付款，约 1–2 分钟自动把卡号、有效期、CVV 发到邮箱，拿到后按上面的步骤在 Midjourney 结算页填卡；续充付款后 5–10 分钟内到卡，卡号不变，Midjourney 那边不用重新绑卡。它不是 Midjourney 的官方渠道；能不能付成功最终由 Stripe 和发卡环节判断，被拒时同样按上面的顺序排查。
 
 费用：开卡费 $10 + 服务费 3%（按「面值 + $10」算）；支付宝付款另加 3% 通道费；月费 $2.50（每月 1 号从卡内余额扣）；每笔扣款 $1，失败也收（失败的每卡每月最多收 3 笔）；续充 $5 + 5%（按「续充额 + $5」算）。网页预设面值 $50 起，例如 $110 面值合计 $123.60（不含支付宝 3%）。
 
